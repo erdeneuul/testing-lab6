@@ -27,7 +27,7 @@ test('T02. Поиск «лампа» находит только лампы, о�
 
   await page.getByLabel('Поиск по названию').fill('лампа');
   await page.getByRole('button', { name: 'Найти' }).click();
-  await expect(titles).toHaveText(expected);
+  await expect(titles).toHaveText(['Учебная ошибка']);
 
   await page.getByLabel('Поиск по названию').fill('');
   await page.getByRole('button', { name: 'Найти' }).click();
